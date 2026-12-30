@@ -1,4 +1,4 @@
-# Tatiane Coutinho de Paula
+# Tatiane de Paula
 
 Junior logistics administrator in Madrid, transitioning from administrative and materials management in Brazil's public health system (2017–2026). I work with Excel, SQL and Power BI, and in March 2027 I start a specialization in Logistics Processes.
 
