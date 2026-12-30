@@ -10,7 +10,7 @@ Excel · SQL · Power BI (DAX) · Basic Python · WMS/SAP/ERP in training
 
 ## Featured project / Proyecto destacado
 
-**[Deliveries in Brazilian e-commerce (Olist, 2016–2018)](https://github.com/tatianecoutinho/olist-entregas-powerbi)** — analysis of delivery delays, freight costs and customer satisfaction with SQL + Power BI. / Análisis de retrasos, fletes y satisfacción del cliente con SQL + Power BI.
+**[Deliveries in Brazilian e-commerce (Olist, 2016–2018)](https://github.com/depaulauser/olist-entregas-powerbi)** — analysis of delivery delays, freight costs and customer satisfaction with SQL + Power BI. / Análisis de retrasos, fletes y satisfacción del cliente con SQL + Power BI.
 
 - 7.99% of orders arrived late; average rating dropped from 4.29 (on time) to 2.57 (late).
 - Average freight ranged from R$ 15.11 (SP) to R$ 43.09 (PB and RR).
