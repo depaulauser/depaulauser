@@ -1,8 +1,7 @@
 # Tatiane de Paula
 
-Junior logistics administrator in Madrid, transitioning from administrative and materials management in Brazil's public health system (2017–2026). I work with Excel, SQL and Power BI, and in March 2027 I start a specialization in Logistics Processes.
-
-Administradora logística junior en Madrid, en transición desde la gestión administrativa y de materiales en la salud pública de Brasil (2017–2026). Trabajo con Excel, SQL y Power BI, y en marzo de 2027 empiezo la especialización en Procesos Logísticos.
+Junior logistics administrator in Madrid, transitioning from administrative and materials management in Brazil's health system (2017–2026). I work with Excel, SQL and Power BI.
+Administradora logística junior en Madrid, en transición desde la gestión administrativa y de materiales en la salud de Brasil (2017–2026). Trabajo con Excel, SQL y Power BI.
 
 ## Tools / Herramientas
 
